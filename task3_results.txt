@@ -1,0 +1,22 @@
+Train/Val/Test rows: 2712 / 904 / 905
+
+Candidate models and validation F1-scores:
+KNN (n_neighbors=3): 0.126
+KNN (n_neighbors=5): 0.132
+KNN (n_neighbors=9): 0.118
+Decision Tree (max_depth=3): 0.053
+Decision Tree (max_depth=5): 0.068
+Decision Tree (max_depth=8): 0.230
+
+Chosen classifier: Decision Tree (max_depth=8) (validation F1 = 0.230)
+
+Final test results
+Confusion matrix:
+ [[777  24]
+ [ 91  13]]
+Precision: 0.351
+Recall: 0.125
+F1-score: 0.184
+ROC-AUC: 0.55
+
+Conclusion: The chosen model produced 91 false negatives, meaning it missed 91 of the 104 customers who actually subscribed. Its recall is 0.125, so it finds only that share of real subscribers. Since the 'yes' class is rare, a low recall means many potential sales are lost even if overall accuracy looks fine.
