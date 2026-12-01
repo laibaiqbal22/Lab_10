@@ -1,0 +1,25 @@
+
+Depth 4
+Confusion matrix:
+ [[800   1]
+ [104   0]]
+Precision: 0.0
+Recall: 0.0
+F1-score: 0.0
+ROC-AUC: 0.531
+
+Depth 8
+Confusion matrix:
+ [[788  13]
+ [104   0]]
+Precision: 0.0
+Recall: 0.0
+F1-score: 0.0
+ROC-AUC: 0.561
+
+Comparison
+depth | F1-score | ROC-AUC
+    4 |    0.000 |   0.531
+    8 |    0.000 |   0.561
+
+Depth 4 has the better test F1-score (0.000).
