@@ -1,0 +1,11 @@
+Dataset rows: 4521
+Train/test rows: 3616 / 905
+Confusion matrix:
+ [[756  45]
+ [ 97   7]]
+Precision: 0.135
+Recall: 0.067
+F1-score: 0.09
+ROC-AUC: 0.532
+False positive: the model predicts a customer will subscribe but they will not, so the bank wastes a call on them.
+False negative: the model predicts a customer will not subscribe but they would have, so the bank misses a real sale.
